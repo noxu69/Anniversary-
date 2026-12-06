@@ -1,0 +1,917 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy 1 Year & 2 Months, Ritijaaaaaaa! 💕</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Romantic Script & Clean Warm Sans-Serif -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&family=Playfair+Display:ital,wght@0,600;0,700;1,500&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        script: ['"Dancing Script"', 'cursive'],
+                        serif: ['"Playfair Display"', 'serif'],
+                        sans: ['"Quicksand"', 'sans-serif'],
+                    },
+                    colors: {
+                        blush: {
+                            50: '#fff5f7',
+                            100: '#ffe4ea',
+                            200: '#fecdd8',
+                            300: '#fda4b8',
+                            400: '#fb7192',
+                            500: '#f43f6b',
+                            600: '#e11d52',
+                        },
+                        cream: '#fffaf7',
+                        lavender: '#f3e8ff',
+                        rosegold: '#e09f9f',
+                    }
+                }
+            }
+        }
+    </script>
+
+    <style>
+        /* Custom Smooth Scrolling & Base Theme */
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: 'Quicksand', sans-serif;
+            background: linear-gradient(135deg, #fff5f7 0%, #fffaf7 45%, #f8f0fc 100%);
+            color: #4a2c36;
+            overflow-x: hidden;
+        }
+
+        /* Floating Background Hearts Animation */
+        @keyframes floatUp {
+            0% {
+                transform: translateY(105vh) scale(0.6) rotate(0deg);
+                opacity: 0;
+            }
+            15% {
+                opacity: 0.75;
+            }
+            85% {
+                opacity: 0.75;
+            }
+            100% {
+                transform: translateY(-15vh) scale(1.1) rotate(25deg);
+                opacity: 0;
+            }
+        }
+
+        .floating-bg-heart {
+            position: fixed;
+            bottom: -50px;
+            pointer-events: none;
+            z-index: 0;
+            animation: floatUp linear infinite;
+            user-select: none;
+        }
+
+        /* Soft Pulse & Glow */
+        @keyframes softHeartbeat {
+            0%, 100% { transform: scale(1); }
+            15% { transform: scale(1.12); }
+            30% { transform: scale(1); }
+            45% { transform: scale(1.08); }
+            60% { transform: scale(1); }
+        }
+        .heartbeat {
+            display: inline-block;
+            animation: softHeartbeat 2.2s infinite ease-in-out;
+        }
+
+        /* 3D Flip Card Styling for 14 Reasons */
+        .perspective-1000 {
+            perspective: 1000px;
+        }
+        .flip-card-inner {
+            position: relative;
+            width: 100%;
+            height: 100%;
+            transition: transform 0.65s cubic-bezier(0.34, 1.56, 0.64, 1);
+            transform-style: preserve-3d;
+        }
+        .flip-card.flipped .flip-card-inner {
+            transform: rotateY(180deg);
+        }
+        .flip-card-front, .flip-card-back {
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            -webkit-backface-visibility: hidden;
+            backface-visibility: hidden;
+            border-radius: 1.5rem;
+        }
+        .flip-card-back {
+            transform: rotateY(180deg);
+        }
+
+        /* Paper Texture / Letter Styling */
+        .love-letter-paper {
+            background-color: #fffdfb;
+            background-image: radial-gradient(#f9d5df 0.75px, transparent 0.75px), radial-gradient(#f9d5df 0.75px, #fffdfb 0.75px);
+            background-size: 30px 30px;
+            background-position: 0 0, 15px 15px;
+            box-shadow: 0 20px 50px -12px rgba(244, 63, 107, 0.16);
+        }
+
+        /* Custom Jar Liquid Wave */
+        @keyframes waveMove {
+            0% { transform: translateX(0); }
+            50% { transform: translateX(-25%); }
+            100% { transform: translateX(0); }
+        }
+        .jar-liquid {
+            transition: height 0.6s cubic-bezier(0.34, 1.56, 0.64, 1);
+        }
+
+        /* Burst Particles */
+        @keyframes burstParticle {
+            0% {
+                transform: translate(0, 0) scale(0.5);
+                opacity: 1;
+            }
+            100% {
+                transform: translate(var(--tx), var(--ty)) scale(1.3) rotate(var(--rot));
+                opacity: 0;
+            }
+        }
+        .burst-item {
+            position: fixed;
+            pointer-events: none;
+            z-index: 9999;
+            animation: burstParticle 1.3s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        }
+
+        /* Toast Notification Slide */
+        @keyframes popToast {
+            0% { transform: translateY(20px) scale(0.9); opacity: 0; }
+            15% { transform: translateY(0) scale(1); opacity: 1; }
+            85% { transform: translateY(0) scale(1); opacity: 1; }
+            100% { transform: translateY(-15px) scale(0.95); opacity: 0; }
+        }
+        .toast-anim {
+            animation: popToast 3s ease forwards;
+        }
+    </style>
+</head>
+<body class="relative antialiased selection:bg-blush-200 selection:text-blush-600">
+
+    <!-- Ambient Floating Background Hearts Container -->
+    <div id="ambient-hearts" aria-hidden="true"></div>
+
+    <!-- Floating Toast Container for Cute Popups & Confirmations -->
+    <div id="toast-container" class="fixed bottom-6 left-1/2 -translate-x-1/2 z-50 flex flex-col items-center gap-2 pointer-events-none w-11/12 max-w-md"></div>
+
+    <!-- Subtle Sticky Navigation -->
+    <nav class="sticky top-3 z-40 mx-auto max-w-4xl px-4">
+        <div class="bg-white/80 backdrop-blur-md border border-blush-200/80 shadow-lg shadow-blush-200/20 rounded-full px-4 py-2.5 flex items-center justify-between text-xs sm:text-sm font-semibold text-blush-600">
+            <a href="#top" class="flex items-center gap-1.5 font-script text-xl sm:text-2xl text-blush-500 hover:scale-105 transition">
+                <span>Ritijaaaaaaa</span>
+                <span class="heartbeat">💖</span>
+            </a>
+            <div class="flex items-center gap-2 sm:gap-5">
+                <a href="#letter" class="hover:text-blush-400 transition px-2 py-1 rounded-full hover:bg-blush-50">Love Letter</a>
+                <a href="#reasons" class="hover:text-blush-400 transition px-2 py-1 rounded-full hover:bg-blush-50">14 Reasons</a>
+                <a href="#envelopes" class="hover:text-blush-400 transition px-2 py-1 rounded-full hover:bg-blush-50 hidden sm:inline-block">Open When</a>
+                <a href="#jar" class="hover:text-blush-400 transition px-2 py-1 rounded-full hover:bg-blush-50">Hugs Jar</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Main Content Wrapper -->
+    <main id="top" class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 pt-8 pb-20 space-y-20 sm:space-y-28">
+
+        <!-- 1. HERO SECTION -->
+        <section class="text-center pt-4 sm:pt-8 space-y-6">
+            <!-- Cute Badge -->
+            <div class="inline-flex items-center gap-2 bg-white/90 border border-blush-200 px-4 py-1.5 rounded-full shadow-sm text-blush-500 font-semibold text-xs sm:text-sm tracking-wide">
+                <span>✨ 14 Months of Magic Together ✨</span>
+            </div>
+
+            <!-- Decorative Cute SVG Couple Bears / Hearts -->
+            <div class="flex justify-center">
+                <div class="relative bg-white/80 p-4 rounded-full shadow-md border border-blush-100">
+                    <svg class="w-24 h-24 sm:w-28 sm:h-28" viewBox="0 0 120 120" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Soft Glow Circle -->
+                        <circle cx="60" cy="60" r="54" fill="#FFF0F5"/>
+                        <!-- Left Cute Bear -->
+                        <circle cx="28" cy="44" r="9" fill="#D4A373"/>
+                        <circle cx="48" cy="44" r="9" fill="#D4A373"/>
+                        <circle cx="38" cy="58" r="18" fill="#E6B88A"/>
+                        <circle cx="33" cy="55" r="2.2" fill="#4A2C36"/>
+                        <circle cx="43" cy="55" r="2.2" fill="#4A2C36"/>
+                        <ellipse cx="38" cy="61" rx="5" ry="3.8" fill="#FFF5F7"/>
+                        <circle cx="38" cy="60" r="1.8" fill="#4A2C36"/>
+                        <circle cx="29" cy="60" r="2.8" fill="#FDA4B8" opacity="0.7"/>
+                        <!-- Right Cute Bunny/Bear -->
+                        <ellipse cx="74" cy="36" rx="5.5" ry="14" transform="rotate(-10 74 36)" fill="#F8EDEB"/>
+                        <ellipse cx="88" cy="36" rx="5.5" ry="14" transform="rotate(10 88 36)" fill="#F8EDEB"/>
+                        <circle cx="81" cy="58" r="18" fill="#FFFDFD" stroke="#F3D5DC" stroke-width="1.5"/>
+                        <circle cx="76" cy="55" r="2.2" fill="#4A2C36"/>
+                        <circle cx="86" cy="55" r="2.2" fill="#4A2C36"/>
+                        <circle cx="81" cy="60" r="1.8" fill="#FB7192"/>
+                        <circle cx="90" cy="60" r="2.8" fill="#FDA4B8" opacity="0.7"/>
+                        <!-- Floating Heart Between Them -->
+                        <path d="M60 36C60 36 51 28 46 33C42 37 46 44 60 52C74 44 78 37 74 33C69 28 60 36 60 36Z" fill="#F43F6B"/>
+                        <!-- Little Sparkles -->
+                        <path d="M60 14L61.8 19.2L67 21L61.8 22.8L60 28L58.2 22.8L53 21L58.2 19.2L60 14Z" fill="#FBBF24"/>
+                    </svg>
+                </div>
+            </div>
+
+            <!-- Big Celebratory Headline -->
+            <div class="space-y-3 max-w-3xl mx-auto">
+                <h1 class="font-serif text-3xl sm:text-5xl md:text-6xl font-bold text-blush-600 leading-tight">
+                    Happy 1 Year &amp; 2 Months,
+                    <span class="block font-script text-5xl sm:text-7xl md:text-8xl text-blush-500 mt-1 drop-shadow-sm">
+                        Ritijaaaaaaa! 💕
+                    </span>
+                </h1>
+                <p class="text-base sm:text-lg md:text-xl text-rose-900/80 max-w-2xl mx-auto font-medium leading-relaxed px-2">
+                    426+ days of your cute voice, endless laughter, late-night talks, and falling deeper in love with you every single moment.
+                </p>
+            </div>
+
+            <!-- Milestone Counter Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-5 gap-3 sm:gap-4 max-w-4xl mx-auto pt-2">
+                <div class="bg-white/90 backdrop-blur-sm border border-blush-200 rounded-3xl p-4 shadow-sm hover:shadow-md hover:-translate-y-1 transition">
+                    <div class="text-2xl sm:text-3xl font-bold text-blush-500">1 Yr 2 Mo</div>
+                    <div class="text-xs sm:text-sm font-semibold text-rose-800/70 mt-1">Pure Magic ✨</div>
+                </div>
+                <div class="bg-white/90 backdrop-blur-sm border border-blush-200 rounded-3xl p-4 shadow-sm hover:shadow-md hover:-translate-y-1 transition">
+                    <div class="text-2xl sm:text-3xl font-bold text-blush-500" data-count="14">14</div>
+                    <div class="text-xs sm:text-sm font-semibold text-rose-800/70 mt-1">Months Together 🗓️</div>
+                </div>
+                <div class="bg-white/90 backdrop-blur-sm border border-blush-200 rounded-3xl p-4 shadow-sm hover:shadow-md hover:-translate-y-1 transition">
+                    <div class="text-2xl sm:text-3xl font-bold text-blush-500">426+</div>
+                    <div class="text-xs sm:text-sm font-semibold text-rose-800/70 mt-1">Days Loving You 🌸</div>
+                </div>
+                <div class="bg-white/90 backdrop-blur-sm border border-blush-200 rounded-3xl p-4 shadow-sm hover:shadow-md hover:-translate-y-1 transition">
+                    <div class="text-2xl sm:text-3xl font-bold text-blush-500">10,224+</div>
+                    <div class="text-xs sm:text-sm font-semibold text-rose-800/70 mt-1">Hours of Smiles ☀️</div>
+                </div>
+                <div class="col-span-2 sm:col-span-1 bg-gradient-to-br from-blush-500 to-pink-500 text-white rounded-3xl p-4 shadow-md hover:shadow-lg hover:-translate-y-1 transition flex flex-col justify-center">
+                    <div class="text-2xl sm:text-3xl font-bold">∞</div>
+                    <div class="text-xs sm:text-sm font-semibold text-blush-100 mt-1">Forever To Go 💖</div>
+                </div>
+            </div>
+
+            <!-- Interactive Burst of Love CTA -->
+            <div class="pt-3">
+                <button id="love-burst-btn" onclick="triggerLoveBurst(event)" class="group relative inline-flex items-center gap-3 bg-gradient-to-r from-blush-500 via-pink-500 to-rose-400 text-white font-bold text-base sm:text-lg px-8 py-4 rounded-full shadow-lg shadow-blush-300/60 hover:shadow-xl hover:scale-105 active:scale-95 transition-all cursor-pointer">
+                    <span>Send Ritijaaaaaaa a Burst of Love</span>
+                    <span class="text-2xl group-hover:rotate-12 transition-transform">💖</span>
+                </button>
+                <p class="text-xs text-rose-400 mt-2.5 font-medium">Tap the button for a surprise shower of love &amp; cute compliments!</p>
+            </div>
+        </section>
+
+        <!-- 2. HEARTFELT LOVE LETTER / SWEET PARAGRAPH SECTION -->
+        <section id="letter" class="max-w-3xl mx-auto">
+            <div class="text-center mb-6 space-y-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-blush-400">From My Heart To Yours</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-blush-600">A Little Love Letter For You 💌</h2>
+            </div>
+
+            <div class="love-letter-paper relative rounded-3xl border-2 border-blush-200 p-6 sm:p-10 md:p-12 transition-all">
+                <!-- Decorative Wax Seal Top Right -->
+                <div class="absolute -top-5 right-6 sm:right-10 w-12 h-12 bg-gradient-to-br from-blush-500 to-rose-600 rounded-full shadow-md flex items-center justify-center text-white text-xl border-2 border-white transform rotate-12" title="Sealed with love">
+                    ❤️
+                </div>
+
+                <div id="love-paragraph-text" class="space-y-5 text-base sm:text-lg leading-relaxed text-rose-950/90 font-medium">
+                    <p class="font-script text-3xl sm:text-4xl text-blush-500">
+                        My dearest Ritijaaaaaaa,
+                    </p>
+                    <p>
+                        Happy 1 year and 2 months to us! Fourteen whole months have passed since our journey began, and honestly, every single day with you still feels like my favorite blessing. Looking back at how much we’ve laughed, talked, shared, and grown together makes my heart feel so full. You didn’t just become my girlfriend—you became my best friend, my safe place, my biggest smile, and the sweetest part of my everyday life.
+                    </p>
+                    <p>
+                        I adore everything about you—the way your eyes light up when you’re happy, your adorable little moods, the warmth in your voice, and how effortlessly you make even the most ordinary days feel special. Whenever life gets stressful or tiring, just thinking of you or talking to you makes everything feel lighter and brighter. Thank you for loving me the way you do, for understanding me, and for bringing so much softness and joy into my world.
+                    </p>
+                    <p>
+                        1 year and 2 months is just the sweetest beginning of our story. I can’t wait for all the countless dates, late-night talks, silly inside jokes, warm hugs, and beautiful memories still waiting for us ahead. I love you endlessly, today and always! 💕✨
+                    </p>
+                    <p class="font-script text-2xl sm:text-3xl text-blush-500 pt-2">
+                        Forever yours, always &amp; completely ❤️
+                    </p>
+                </div>
+
+                <!-- Copy Paragraph Action Bar -->
+                <div class="mt-8 pt-6 border-t border-blush-100 flex flex-col sm:flex-row items-center justify-between gap-4">
+                    <span class="text-xs sm:text-sm text-rose-500 font-semibold">Want to send this paragraph to her on WhatsApp or Instagram?</span>
+                    <button onclick="copyLoveLetter()" class="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-blush-100 hover:bg-blush-200 text-blush-600 font-bold text-sm px-5 py-3 rounded-2xl transition active:scale-95 cursor-pointer">
+                        <span>Copy Sweet Paragraph</span>
+                        <span>📋</span>
+                    </button>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 14 REASONS WHY I ADORE YOU (1 FOR EACH MONTH) -->
+        <section id="reasons" class="space-y-8">
+            <div class="text-center space-y-2 max-w-2xl mx-auto">
+                <span class="text-xs font-bold uppercase tracking-widest text-blush-400">1 Reason For Every Month Together</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-blush-600">14 Reasons Why I Adore You 🌸</h2>
+                <p class="text-sm sm:text-base text-rose-800/75 font-medium">Tap any of the 14 cards below to flip it and reveal a reason you make me the happiest person alive!</p>
+            </div>
+
+            <div class="flex justify-center">
+                <button onclick="flipAllCards()" class="text-xs sm:text-sm font-bold text-blush-500 bg-white border border-blush-200 hover:bg-blush-50 px-4 py-2 rounded-full shadow-sm transition cursor-pointer">
+                    ✨ Flip / Unflip All 14 Cards ✨
+                </button>
+            </div>
+
+            <div id="reasons-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-3 sm:gap-5">
+                <!-- Populated dynamically via JS for all 14 months -->
+            </div>
+        </section>
+
+        <!-- 4. INTERACTIVE "OPEN WHEN..." CUTE ENVELOPES -->
+        <section id="envelopes" class="space-y-8">
+            <div class="text-center space-y-2 max-w-2xl mx-auto">
+                <span class="text-xs font-bold uppercase tracking-widest text-blush-400">Little Pocket Notes For You</span>
+                <h2 class="font-serif text-3xl sm:text-4xl font-bold text-blush-600">“Open When…” Cute Envelopes ✉️</h2>
+                <p class="text-sm sm:text-base text-rose-800/75 font-medium">Whenever you need a little extra love, tap an envelope to open your note.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4 sm:gap-6">
+                <!-- Envelope 1 -->
+                <button onclick="openEnvelope(0)" class="group text-left bg-white/90 hover:bg-white border-2 border-blush-200 hover:border-blush-400 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-3xl group-hover:scale-125 transition-transform">🥺</span>
+                        <span class="text-xs font-bold bg-blush-100 text-blush-600 px-3 py-1 rounded-full">Tap to Open</span>
+                    </div>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-rose-950">Open when you miss me</h3>
+                    <p class="text-xs sm:text-sm text-rose-700/70 mt-1">For the moments we aren't right next to each other...</p>
+                </button>
+
+                <!-- Envelope 2 -->
+                <button onclick="openEnvelope(1)" class="group text-left bg-white/90 hover:bg-white border-2 border-blush-200 hover:border-blush-400 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-3xl group-hover:scale-125 transition-transform">🌧️</span>
+                        <span class="text-xs font-bold bg-blush-100 text-blush-600 px-3 py-1 rounded-full">Tap to Open</span>
+                    </div>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-rose-950">Open when you're having a bad day</h3>
+                    <p class="text-xs sm:text-sm text-rose-700/70 mt-1">A warm virtual hug whenever things feel heavy...</p>
+                </button>
+
+                <!-- Envelope 3 -->
+                <button onclick="openEnvelope(2)" class="group text-left bg-white/90 hover:bg-white border-2 border-blush-200 hover:border-blush-400 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-3xl group-hover:scale-125 transition-transform">😊</span>
+                        <span class="text-xs font-bold bg-blush-100 text-blush-600 px-3 py-1 rounded-full">Tap to Open</span>
+                    </div>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-rose-950">Open when you need an instant smile</h3>
+                    <p class="text-xs sm:text-sm text-rose-700/70 mt-1">A little reminder of how adorable you are...</p>
+                </button>
+
+                <!-- Envelope 4 -->
+                <button onclick="openEnvelope(3)" class="group text-left bg-white/90 hover:bg-white border-2 border-blush-200 hover:border-blush-400 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-3xl group-hover:scale-125 transition-transform">🌙</span>
+                        <span class="text-xs font-bold bg-blush-100 text-blush-600 px-3 py-1 rounded-full">Tap to Open</span>
+                    </div>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-rose-950">Open late at night before sleeping</h3>
+                    <p class="text-xs sm:text-sm text-rose-700/70 mt-1">Sweet dreams wishes sent straight to my favorite girl...</p>
+                </button>
+
+                <!-- Envelope 5 -->
+                <button onclick="openEnvelope(4)" class="group text-left bg-white/90 hover:bg-white border-2 border-blush-200 hover:border-blush-400 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-3xl group-hover:scale-125 transition-transform">🍫</span>
+                        <span class="text-xs font-bold bg-blush-100 text-blush-600 px-3 py-1 rounded-full">Tap to Open</span>
+                    </div>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-rose-950">Open when you're hungry or cranky</h3>
+                    <p class="text-xs sm:text-sm text-rose-700/70 mt-1">Official coupon for snacks, treats &amp; zero arguments...</p>
+                </button>
+
+                <!-- Envelope 6 -->
+                <button onclick="openEnvelope(5)" class="group text-left bg-white/90 hover:bg-white border-2 border-blush-200 hover:border-blush-400 rounded-3xl p-6 shadow-sm hover:shadow-xl hover:-translate-y-1 transition-all cursor-pointer relative overflow-hidden">
+                    <div class="flex items-center justify-between mb-3">
+                        <span class="text-3xl group-hover:scale-125 transition-transform">❤️</span>
+                        <span class="text-xs font-bold bg-blush-100 text-blush-600 px-3 py-1 rounded-full">Tap to Open</span>
+                    </div>
+                    <h3 class="font-serif text-lg sm:text-xl font-bold text-rose-950">Open when you want to know how much I love you</h3>
+                    <p class="text-xs sm:text-sm text-rose-700/70 mt-1">Spoiler: More than words could ever measure...</p>
+                </button>
+            </div>
+        </section>
+
+        <!-- 5. CUTE INTERACTIVE LOVE METER & HUGS/KISSES JAR -->
+        <section id="jar" class="grid grid-cols-1 lg:grid-cols-2 gap-6 sm:gap-8 items-stretch">
+            
+            <!-- Left Card: Hugs & Kisses Jar -->
+            <div class="bg-white/90 backdrop-blur-sm border-2 border-blush-200 rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
+                <div class="text-center space-y-1">
+                    <span class="text-xs font-bold uppercase tracking-widest text-blush-400">Unlimited Supply</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-blush-600">Ritijaaaaaaa’s Hugs &amp; Kisses Jar 🫙💕</h3>
+                    <p class="text-xs sm:text-sm text-rose-800/75 font-medium">Tap the buttons below to fill your jar with endless affection!</p>
+                </div>
+
+                <!-- Visual Jar Container -->
+                <div class="flex flex-col items-center justify-center py-2">
+                    <div class="relative w-44 h-56 sm:w-48 sm:h-60">
+                        <!-- Jar Lid -->
+                        <div class="mx-auto w-28 h-5 bg-gradient-to-r from-amber-200 via-yellow-100 to-amber-200 border-2 border-amber-300 rounded-t-xl shadow-sm"></div>
+                        <div class="mx-auto w-32 h-2.5 bg-amber-300/80 rounded-full mb-0.5"></div>
+                        
+                        <!-- Glass Jar Body -->
+                        <div class="relative w-full h-48 bg-blush-50/60 border-4 border-blush-300 rounded-b-[2.5rem] rounded-t-2xl overflow-hidden shadow-inner flex items-end justify-center">
+                            <!-- Filling Pink Love Liquid -->
+                            <div id="jar-fill" class="jar-liquid w-full bg-gradient-to-t from-blush-500 via-pink-400 to-blush-300 opacity-85" style="height: 28%;"></div>
+                            
+                            <!-- Floating Emojis Inside Jar -->
+                            <div id="jar-emojis" class="absolute inset-0 flex flex-wrap items-center justify-center content-end p-3 gap-1 text-xl pointer-events-none select-none overflow-hidden">
+                                <span>🤗</span><span>😘</span><span>💖</span><span>✨</span>
+                            </div>
+
+                            <!-- Glass Shine Reflection -->
+                            <div class="absolute top-3 left-3 w-2.5 h-28 bg-white/60 rounded-full pointer-events-none"></div>
+                        </div>
+                    </div>
+
+                    <!-- Counter Readout -->
+                    <div class="mt-4 text-center">
+                        <span id="affection-count" class="text-2xl font-bold text-blush-600">14</span>
+                        <span class="text-sm font-semibold text-rose-800/80"> Cuddles &amp; Kisses Stored!</span>
+                        <p id="jar-status-text" class="text-xs text-blush-500 font-semibold mt-0.5">Starting with 14 for our 14 months! 🥰✨</p>
+                    </div>
+                </div>
+
+                <!-- Interactive Affection Buttons -->
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-2.5">
+                    <button onclick="addAffection('🤗', 'Sent a super tight bear hug!')" class="bg-blush-100 hover:bg-blush-200 text-blush-600 font-bold text-xs sm:text-sm py-3 px-3 rounded-2xl transition active:scale-95 flex items-center justify-center gap-1.5 cursor-pointer">
+                        <span>Tight Hug</span>
+                        <span class="text-lg">🤗</span>
+                    </button>
+                    <button onclick="addAffection('😘', 'Sent a sweet forehead kiss!')" class="bg-pink-100 hover:bg-pink-200 text-pink-600 font-bold text-xs sm:text-sm py-3 px-3 rounded-2xl transition active:scale-95 flex items-center justify-center gap-1.5 cursor-pointer">
+                        <span>Forehead Kiss</span>
+                        <span class="text-lg">😘</span>
+                    </button>
+                    <button onclick="addAffection('🥰', 'Sent gentle head pats &amp; squish!')" class="bg-purple-100 hover:bg-purple-200 text-purple-600 font-bold text-xs sm:text-sm py-3 px-3 rounded-2xl transition active:scale-95 flex items-center justify-center gap-1.5 cursor-pointer">
+                        <span>Head Pats</span>
+                        <span class="text-lg">✨</span>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Card: Playful "How Much Do I Love Ritija?" Meter -->
+            <div class="bg-white/90 backdrop-blur-sm border-2 border-blush-200 rounded-3xl p-6 sm:p-8 shadow-sm flex flex-col justify-between space-y-6">
+                <div class="text-center space-y-1">
+                    <span class="text-xs font-bold uppercase tracking-widest text-blush-400">Scientific Love Calculator</span>
+                    <h3 class="font-serif text-2xl sm:text-3xl font-bold text-blush-600">How Much Do I Love Ritijaaaaaaa? 💘</h3>
+                    <p class="text-xs sm:text-sm text-rose-800/75 font-medium">Drag the slider or tap the boost button to measure my love for you!</p>
+                </div>
+
+                <div class="space-y-6 my-auto py-4">
+                    <!-- Dynamic Percentage Display -->
+                    <div class="text-center space-y-2">
+                        <div id="love-meter-value" class="font-serif text-4xl sm:text-5xl font-bold text-blush-500 transition-all">
+                            100% 💖
+                        </div>
+                        <p id="love-meter-caption" class="text-sm sm:text-base font-semibold text-rose-900/80 min-h-[3rem] flex items-center justify-center px-2">
+                            100% pure adoration—and that’s just the baseline! Try boosting it higher!
+                        </p>
+                    </div>
+
+                    <!-- Progress Bar -->
+                    <div class="w-full h-6 bg-blush-100 rounded-full p-1 overflow-hidden border border-blush-200">
+                        <div id="love-meter-bar" class="h-full bg-gradient-to-r from-blush-400 via-pink-500 to-rose-500 rounded-full transition-all duration-500 flex items-center justify-end pr-2 text-xs text-white font-bold" style="width: 75%;">
+                            💗
+                        </div>
+                    </div>
+
+                    <!-- Interactive Range Slider -->
+                    <div class="px-2">
+                        <input id="love-slider" type="range" min="100" max="1000" value="100" oninput="updateLoveMeter(this.value)" class="w-full accent-blush-500 cursor-pointer h-2 bg-blush-200 rounded-lg">
+                        <div class="flex justify-between text-xs font-bold text-rose-400 mt-1.5">
+                            <span>100% (A Lot)</span>
+                            <span>500% (Obsessed)</span>
+                            <span>∞ (Beyond Universe)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Break The Meter Button -->
+                <button onclick="breakLoveMeter()" class="w-full bg-gradient-to-r from-blush-500 to-purple-500 hover:from-blush-600 hover:to-purple-600 text-white font-bold text-sm sm:text-base py-3.5 px-6 rounded-2xl shadow-md hover:shadow-lg transition active:scale-95 cursor-pointer">
+                    🚀 Break The Love Meter Into Infinity! ♾️💖
+                </button>
+            </div>
+        </section>
+
+        <!-- 6. OUR FUTURE BUCKET LIST CHECKLIST -->
+        <section class="max-w-3xl mx-auto bg-white/90 backdrop-blur-sm border-2 border-blush-200 rounded-3xl p-6 sm:p-10 shadow-sm space-y-6">
+            <div class="text-center space-y-2">
+                <span class="text-xs font-bold uppercase tracking-widest text-blush-400">14 Months Down, Forever To Go</span>
+                <h2 class="font-serif text-2xl sm:text-4xl font-bold text-blush-600">Our Cute Future Bucket List 🧸✨</h2>
+                <p class="text-xs sm:text-sm text-rose-800/75 font-medium">Tap items to check off what we’ve done or what we’re doing next!</p>
+            </div>
+
+            <div id="bucket-list" class="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                <!-- Populated via JS -->
+            </div>
+
+            <!-- Add Custom Wish Input -->
+            <form onsubmit="addBucketItem(event)" class="flex flex-col sm:flex-row gap-2.5 pt-2">
+                <input id="new-wish-input" type="text" placeholder="Add a cute date idea for us..." class="flex-1 bg-blush-50/70 border border-blush-200 focus:border-blush-400 focus:outline-none rounded-2xl px-4 py-3 text-sm font-medium text-rose-950 placeholder:text-rose-400">
+                <button type="submit" class="bg-blush-500 hover:bg-blush-600 text-white font-bold text-sm px-6 py-3 rounded-2xl transition active:scale-95 cursor-pointer">
+                    Add Wish 💖
+                </button>
+            </form>
+        </section>
+
+    </main>
+
+    <!-- 7. SWEET CELEBRATORY FOOTER -->
+    <footer class="relative z-10 bg-gradient-to-r from-blush-500 via-pink-500 to-rose-500 text-white py-12 px-4 text-center rounded-t-[2.5rem] shadow-inner">
+        <div class="max-w-3xl mx-auto space-y-4">
+            <div class="text-3xl sm:text-4xl heartbeat">🥂💖✨</div>
+            <h2 class="font-serif text-2xl sm:text-4xl font-bold leading-snug">
+                14 Months Down, Forever To Go —<br>
+                Happy 1 Year &amp; 2 Months, <span class="font-script text-4xl sm:text-5xl">Ritijaaaaaaa!</span>
+            </h2>
+            <p class="text-blush-100 text-sm sm:text-base max-w-xl mx-auto font-medium">
+                Made with all my love just to see that gorgeous smile on your face today. You are my favorite person in the entire world.
+            </p>
+            <div class="pt-3">
+                <button onclick="triggerMassiveCelebration()" class="bg-white text-blush-600 hover:bg-blush-50 font-bold text-sm sm:text-base px-7 py-3.5 rounded-full shadow-lg hover:scale-105 active:scale-95 transition cursor-pointer">
+                    🎉 Replay Celebration Hearts &amp; Sparkles 🎉
+                </button>
+            </div>
+        </div>
+    </footer>
+
+    <!-- MODAL FOR "OPEN WHEN..." ENVELOPES -->
+    <div id="envelope-modal" class="fixed inset-0 z-50 hidden items-center justify-center p-4 bg-rose-950/40 backdrop-blur-sm" onclick="closeEnvelopeModal(event)">
+        <div class="bg-white border-2 border-blush-200 rounded-3xl max-w-lg w-full p-6 sm:p-8 shadow-2xl relative transform transition-all space-y-5" onclick="event.stopPropagation()">
+            <button onclick="closeEnvelopeModal()" class="absolute top-4 right-4 w-9 h-9 rounded-full bg-blush-50 hover:bg-blush-100 text-blush-600 font-bold flex items-center justify-center transition cursor-pointer" aria-label="Close modal">
+                ✕
+            </button>
+            <div class="flex items-center gap-3">
+                <span id="modal-emoji" class="text-4xl">💌</span>
+                <div>
+                    <span class="text-xs font-bold uppercase tracking-wider text-blush-400">A Special Note For Ritijaaaaaaa</span>
+                    <h3 id="modal-title" class="font-serif text-xl sm:text-2xl font-bold text-blush-600">Title</h3>
+                </div>
+            </div>
+            <div class="bg-blush-50/70 border border-blush-100 rounded-2xl p-5 text-rose-950/90 text-sm sm:text-base leading-relaxed font-medium">
+                <p id="modal-body"></p>
+            </div>
+            <div class="flex justify-end">
+                <button onclick="closeEnvelopeModal(); triggerLoveBurst();" class="bg-blush-500 hover:bg-blush-600 text-white font-bold text-sm px-6 py-2.5 rounded-full shadow-sm transition active:scale-95 cursor-pointer">
+                    Send Hug Back 🤗💕
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // ==========================================
+        // 1. AMBIENT FLOATING BACKGROUND HEARTS
+        // ==========================================
+        function createAmbientHearts() {
+            const container = document.getElementById('ambient-hearts');
+            const symbols = ['💖', '💕', '🌸', '✨', '💗', '🤍', '🌷'];
+            const count = 18;
+
+            for (let i = 0; i < count; i++) {
+                const el = document.createElement('div');
+                el.className = 'floating-bg-heart';
+                el.textContent = symbols[i % symbols.length];
+                el.style.left = `${Math.random() * 100}vw`;
+                el.style.fontSize = `${14 + Math.random() * 18}px`;
+                el.style.animationDuration = `${12 + Math.random() * 14}s`;
+                el.style.animationDelay = `${-Math.random() * 20}s`;
+                container.appendChild(el);
+            }
+        }
+
+        // ==========================================
+        // 2. SWEET POPUP TOASTS & BURST OF LOVE
+        // ==========================================
+        const sweetCompliments = [
+            "You have the cutest smile in the universe, Ritijaaaaaaa! 😍",
+            "14 months with you and I’m still obsessed with you! 💖",
+            "You are my favorite notification every single day 📱💕",
+            "Officially the prettiest, sweetest girl ever! 🌸✨",
+            "Sending you 1,000,000 forehead kisses right now! 😘",
+            "Every love song reminds me of you 🎶❤️",
+            "You make my heart do happy little flips! 🦋💗",
+            "Best 1 year & 2 months of my entire life! 🥰"
+        ];
+
+        function showToast(message) {
+            const container = document.getElementById('toast-container');
+            const toast = document.createElement('div');
+            toast.className = 'toast-anim bg-white/95 backdrop-blur-md border-2 border-blush-300 text-blush-600 font-bold text-xs sm:text-sm px-5 py-3 rounded-full shadow-xl text-center';
+            toast.textContent = message;
+            container.appendChild(toast);
+
+            setTimeout(() => {
+                toast.remove();
+            }, 3000);
+        }
+
+        function triggerLoveBurst(event) {
+            const originX = event && event.clientX ? event.clientX : window.innerWidth / 2;
+            const originY = event && event.clientY ? event.clientY : window.innerHeight / 2;
+            const particles = ['💖', '💕', '✨', '🌸', '🥰', '💘', '🍓', '🦋'];
+
+            for (let i = 0; i < 26; i++) {
+                const p = document.createElement('div');
+                p.className = 'burst-item text-xl sm:text-2xl';
+                p.textContent = particles[Math.floor(Math.random() * particles.length)];
+                p.style.left = `${originX}px`;
+                p.style.top = `${originY}px`;
+
+                const angle = Math.random() * Math.PI * 2;
+                const distance = 80 + Math.random() * 200;
+                const tx = Math.cos(angle) * distance;
+                const ty = Math.sin(angle) * distance - 60;
+                const rot = (Math.random() - 0.5) * 360;
+
+                p.style.setProperty('--tx', `${tx}px`);
+                p.style.setProperty('--ty', `${ty}px`);
+                p.style.setProperty('--rot', `${rot}deg`);
+
+                document.body.appendChild(p);
+                setTimeout(() => p.remove(), 1300);
+            }
+
+            const randomCompliment = sweetCompliments[Math.floor(Math.random() * sweetCompliments.length)];
+            showToast(randomCompliment);
+        }
+
+        function triggerMassiveCelebration() {
+            for (let i = 0; i < 4; i++) {
+                setTimeout(() => {
+                    triggerLoveBurst({
+                        clientX: window.innerWidth * (0.2 + Math.random() * 0.6),
+                        clientY: window.innerHeight * (0.3 + Math.random() * 0.4)
+                    });
+                }, i * 280);
+            }
+        }
+
+        // ==========================================
+        // 3. COPY LOVE LETTER PARAGRAPH
+        // ==========================================
+        function copyLoveLetter() {
+            const letterElement = document.getElementById('love-paragraph-text');
+            const textToCopy = letterElement.innerText.trim();
+
+            const textarea = document.createElement('textarea');
+            textarea.value = textToCopy;
+            textarea.style.position = 'fixed';
+            textarea.style.opacity = '0';
+            document.body.appendChild(textarea);
+            textarea.select();
+
+            try {
+                document.execCommand('copy');
+                showToast("Copied! Ready to paste & send to Ritijaaaaaaa 💌✨");
+                triggerLoveBurst();
+            } catch (err) {
+                showToast("Could not copy automatically—select the text above to copy! 💕");
+            }
+            document.body.removeChild(textarea);
+        }
+
+        // ==========================================
+        // 4. 14 REASONS WHY I ADORE YOU (14 MONTHS)
+        // ==========================================
+        const reasonsData = [
+            { month: "Month 1", emoji: "✨", reason: "The way your smile instantly lights up my entire mood no matter what." },
+            { month: "Month 2", emoji: "🎶", reason: "Your sweet voice—hearing you talk is honestly my favorite sound." },
+            { month: "Month 3", emoji: "🧸", reason: "How effortlessly cute you are even when you’re not even trying." },
+            { month: "Month 4", emoji: "💬", reason: "Our endless conversations where hours feel like just five minutes." },
+            { month: "Month 5", emoji: "🌸", reason: "Your kind, caring heart and how deeply you care about the people you love." },
+            { month: "Month 6", emoji: "😂", reason: "Your adorable laugh and all the silly inside jokes only we understand." },
+            { month: "Month 7", emoji: "🏡", reason: "How being with you feels like coming home—safe, warm, and peaceful." },
+            { month: "Month 8", emoji: "🥺", reason: "Your cute little expressions and moods that make me want to squish you with hugs." },
+            { month: "Month 9", emoji: "🌟", reason: "The way you always support me, believe in me, and want the best for me." },
+            { month: "Month 10", emoji: "👀", reason: "Your gorgeous eyes that I could get lost looking into forever." },
+            { month: "Month 11", emoji: "🦋", reason: "That you still give me butterflies even after all this time together." },
+            { month: "Month 12", emoji: "🎂", reason: "Making our whole first year together the happiest chapter of my life." },
+            { month: "Month 13", emoji: "🌈", reason: "Turning even ordinary, boring days into memories I want to keep forever." },
+            { month: "Month 14", emoji: "💖", reason: "Simply being YOU, Ritijaaaaaaa—my best friend, my love, my everything." }
+        ];
+
+        function renderReasons() {
+            const grid = document.getElementById('reasons-grid');
+            grid.innerHTML = reasonsData.map((item, idx) => `
+                <div class="flip-card perspective-1000 h-44 sm:h-48 cursor-pointer select-none" onclick="this.classList.toggle('flipped')">
+                    <div class="flip-card-inner shadow-sm hover:shadow-md rounded-3xl">
+                        <!-- Front -->
+                        <div class="flip-card-front bg-white/95 border-2 border-blush-200 p-4 flex flex-col items-center justify-center text-center space-y-2">
+                            <span class="text-xs font-bold uppercase tracking-wider text-blush-400 bg-blush-50 px-3 py-1 rounded-full">${item.month}</span>
+                            <div class="text-3xl sm:text-4xl">${item.emoji}</div>
+                            <div class="font-serif font-bold text-rose-950 text-base sm:text-lg">Reason #${idx + 1}</div>
+                            <span class="text-[11px] font-semibold text-blush-400">Tap to reveal 💕</span>
+                        </div>
+                        <!-- Back -->
+                        <div class="flip-card-back bg-gradient-to-br from-blush-500 to-pink-500 text-white p-4 sm:p-5 flex flex-col items-center justify-center text-center shadow-inner">
+                            <span class="text-lg mb-1">${item.emoji}</span>
+                            <p class="text-xs sm:text-sm font-semibold leading-snug">${item.reason}</p>
+                        </div>
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        let allFlipped = false;
+        function flipAllCards() {
+            allFlipped = !allFlipped;
+            document.querySelectorAll('.flip-card').forEach(card => {
+                if (allFlipped) card.classList.add('flipped');
+                else card.classList.remove('flipped');
+            });
+        }
+
+        // ==========================================
+        // 5. "OPEN WHEN..." ENVELOPES MODAL
+        // ==========================================
+        const envelopesData = [
+            {
+                emoji: "🥺",
+                title: "Open when you miss me",
+                body: "Hey my love, if you’re missing me right now, just close your eyes for a second and imagine me wrapping you in the tightest, warmest bear hug. Even when we’re apart, you are always right here in my thoughts and in my heart. Text me or call me right now—I’m always waiting for you! 💕"
+            },
+            {
+                emoji: "🌧️",
+                title: "Open when you're having a bad day",
+                body: "Take a deep breath, Ritijaaaaaaa. Whatever is stressing you out today doesn’t stand a chance against how strong, smart, and amazing you are. You don’t have to carry everything alone—I’m right here in your corner, cheering for you and ready to listen whenever you want to vent. Sending you 100 forehead kisses! 🌸"
+            },
+            {
+                emoji: "😊",
+                title: "Open when you need an instant smile",
+                body: "Reminder: Somewhere out there (right here!), there is someone who thinks you are the cutest human being on planet Earth, replays your laugh in their head, and smiles like an idiot every time your name pops up on their screen. Yes, that’s me! Now give me that pretty smile! 🥰✨"
+            },
+            {
+                emoji: "🌙",
+                title: "Open late at night before sleeping",
+                body: "Goodnight my sleepyhead! Thank you for making today brighter just by existing. Put your worries away for the night, get cozy under your blanket, and have the sweetest dreams. I’ll be right there loving you first thing tomorrow morning too. Sweet dreams, Ritijaaaaaaa! 💫💖"
+            },
+            {
+                emoji: "🍫",
+                title: "Open when you're hungry or cranky",
+                body: "EMERGENCY ALERT: Cute girlfriend needs snacks immediately! 🚨 Consider this your official golden ticket for your favorite food, chocolates, ice cream, and zero arguments from me. Tell me what you’re craving right now! 🍓🍦"
+            },
+            {
+                emoji: "❤️",
+                title: "Open when you want to know how much I love you",
+                body: "After 1 year and 2 months, I love you more than all the stars in the sky, more than coffee in the morning, and more than words could ever fit on this screen. Loving you is the easiest, best decision I’ve ever made. Happy 14 months, my forever favorite person! ♾️💘"
+            }
+        ];
+
+        function openEnvelope(index) {
+            const data = envelopesData[index];
+            document.getElementById('modal-emoji').textContent = data.emoji;
+            document.getElementById('modal-title').textContent = data.title;
+            document.getElementById('modal-body').textContent = data.body;
+
+            const modal = document.getElementById('envelope-modal');
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+        }
+
+        function closeEnvelopeModal(event) {
+            if (event && event.target !== document.getElementById('envelope-modal')) return;
+            const modal = document.getElementById('envelope-modal');
+            modal.classList.add('hidden');
+            modal.classList.remove('flex');
+        }
+
+        // ==========================================
+        // 6. HUGS & KISSES JAR LOGIC
+        // ==========================================
+        let affectionCount = 14;
+        function addAffection(emoji, message) {
+            affectionCount++;
+            document.getElementById('affection-count').textContent = affectionCount;
+
+            // Increase liquid height smoothly up to 96%
+            const fillPercent = Math.min(96, 28 + (affectionCount - 14) * 3.5);
+            document.getElementById('jar-fill').style.height = `${fillPercent}%`;
+
+            // Add emoji inside jar (cap visual emojis at 28 so it stays tidy)
+            const jarEmojis = document.getElementById('jar-emojis');
+            if (jarEmojis.children.length >= 28) {
+                jarEmojis.removeChild(jarEmojis.firstChild);
+            }
+            const span = document.createElement('span');
+            span.textContent = emoji;
+            span.className = 'animate-bounce';
+            jarEmojis.appendChild(span);
+            setTimeout(() => span.classList.remove('animate-bounce'), 1000);
+
+            if (affectionCount >= 30) {
+                document.getElementById('jar-status-text').textContent = "Overflowing with endless love for Ritijaaaaaaa! 💖🌊";
+            }
+
+            showToast(message);
+        }
+
+        // ==========================================
+        // 7. LOVE METER LOGIC
+        // ==========================================
+        function updateLoveMeter(val) {
+            const num = parseInt(val, 10);
+            const valueDisplay = document.getElementById('love-meter-value');
+            const captionDisplay = document.getElementById('love-meter-caption');
+            const bar = document.getElementById('love-meter-bar');
+
+            if (num < 300) {
+                valueDisplay.textContent = `${num}% 💖`;
+                captionDisplay.textContent = "Every single day over these 14 months makes it grow even bigger!";
+                bar.style.width = `${Math.min(100, (num / 1000) * 100 + 25)}%`;
+            } else if (num < 700) {
+                valueDisplay.textContent = `${num}% 🥰🔥`;
+                captionDisplay.textContent = "Warning: Dangerous levels of cuteness & obsession detected!";
+                bar.style.width = `${Math.min(100, (num / 1000) * 100 + 15)}%`;
+            } else if (num < 980) {
+                valueDisplay.textContent = `${num}% 🚀💘`;
+                captionDisplay.textContent = "Breaking through the roof! Even NASA can’t measure this!";
+                bar.style.width = "95%";
+            } else {
+                valueDisplay.textContent = "INFINITY & BEYOND ♾️💖";
+                captionDisplay.textContent = "Error 404: Limit not found! My love for Ritijaaaaaaa is officially infinite!";
+                bar.style.width = "100%";
+            }
+        }
+
+        function breakLoveMeter() {
+            const slider = document.getElementById('love-slider');
+            slider.value = 1000;
+            updateLoveMeter(1000);
+            triggerLoveBurst();
+        }
+
+        // ==========================================
+        // 8. FUTURE BUCKET LIST CHECKLIST
+        // ==========================================
+        const initialBucketItems = [
+            { text: "Celebrate 1 Year & 2 Months together 💖", done: true },
+            { text: "Late-night ice cream & dessert date 🍦", done: false },
+            { text: "Take 100+ cute matching selfies 📸", done: false },
+            { text: "Stargazing & deep midnight talks ✨", done: false },
+            { text: "Cozy movie marathon with snacks 🍿", done: false },
+            { text: "Matching outfits / cute aesthetic date 🧸", done: false },
+            { text: "Sunset walk holding hands 🌅", done: false },
+            { text: "Celebrate our 2nd Anniversary & forever! 🥂", done: false }
+        ];
+
+        function renderBucketList() {
+            const container = document.getElementById('bucket-list');
+            container.innerHTML = initialBucketItems.map((item, idx) => `
+                <div onclick="toggleBucketItem(${idx})" class="flex items-center gap-3 p-3.5 rounded-2xl border transition cursor-pointer select-none ${item.done ? 'bg-blush-50 border-blush-300 text-blush-600' : 'bg-white border-blush-100 hover:border-blush-300 text-rose-950'}">
+                    <div class="w-6 h-6 rounded-full flex items-center justify-center text-xs font-bold border ${item.done ? 'bg-blush-500 border-blush-500 text-white' : 'border-blush-300 text-transparent'}">
+                        ✓
+                    </div>
+                    <span class="text-xs sm:text-sm font-semibold ${item.done ? 'line-through opacity-80' : ''}">${item.text}</span>
+                </div>
+            `).join('');
+        }
+
+        function toggleBucketItem(idx) {
+            initialBucketItems[idx].done = !initialBucketItems[idx].done;
+            renderBucketList();
+            if (initialBucketItems[idx].done) {
+                showToast("Memory unlocked! Can’t wait for all the rest with you 💕");
+            }
+        }
+
+        function addBucketItem(event) {
+            event.preventDefault();
+            const input = document.getElementById('new-wish-input');
+            const text = input.value.trim();
+            if (!text) return;
+
+            initialBucketItems.push({ text: `${text} 💖`, done: false });
+            input.value = '';
+            renderBucketList();
+            showToast("Added to our cute future bucket list! ✨");
+        }
+
+        // Initialize Everything on Load
+        window.addEventListener('DOMContentLoaded', () => {
+            createAmbientHearts();
+            renderReasons();
+            renderBucketList();
+        });
+    </script>
+</body>
+</html>
